@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<title>Makable DM Privacy Policy · makable</title>
+<style>
+  body { font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; color: #1a1a1a; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #ececec; background: #111; } a { color: #9cc4ff; } }
+  h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 4px; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { opacity: .7; margin-top: 0; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>Makable DM Privacy Policy</h1>
+<p class="meta">Last updated: 16 December 2026</p>
+
+<p>Makable DM is an Instagram automation service run by makable (“we”, “us”). When someone comments on an Instagram post or Reel of a business account that uses Makable DM, it can send that person one private reply by direct message (for example, the link they asked for) and post a public reply to the comment. This policy explains what data Makable DM handles, why, and how you can have it deleted.</p>
+
+<h2>Who this policy covers</h2>
+<ul>
+  <li><strong>Account owners</strong>: the Instagram professional accounts that connect Makable DM.</li>
+  <li><strong>Commenters</strong>: people who comment on those accounts’ posts.</li>
+</ul>
+
+<h2>Data we receive from Instagram</h2>
+<ul>
+  <li>For account owners: the Instagram account ID, username, and an access token granted through Instagram Login with the permissions the owner approves (<code>instagram_business_basic</code>, <code>instagram_business_manage_comments</code>, <code>instagram_business_manage_messages</code>). We also store the posts the owner chooses to automate and the message text they write for them.</li>
+  <li>For commenters: the comment ID, the comment text, the Instagram-scoped user ID and username of the person who commented, and the post it was left on.</li>
+</ul>
+<p>We do not receive or store passwords, email addresses, phone numbers, contacts, or payment details.</p>
+
+<h2>How we use it</h2>
+<ul>
+  <li>To decide whether a comment is asking for what the post offers, a question, spam, or something else.</li>
+  <li>To send at most one private reply per person per post, and to post a public reply to the comment.</li>
+  <li>To avoid messaging the same person twice, respect Instagram’s rate limits, and keep a record of what was sent so the account owner can review it.</li>
+</ul>
+<p>We do not sell personal data, use it for advertising, or build profiles of commenters.</p>
+
+<h2>Service providers</h2>
+<ul>
+  <li><strong>Cloudflare</strong> runs the service and stores its data (Cloudflare Workers, D1, KV and Queues).</li>
+  <li><strong>Google (Gemini API)</strong> receives comment text, without usernames, to classify comments and draft public replies.</li>
+  <li><strong>Meta (Instagram)</strong> receives the messages and replies we send on the account owner’s behalf.</li>
+</ul>
+
+<h2>Retention</h2>
+<p>Comment records are kept while the account owner uses Makable DM, so the service can avoid duplicate messages and the owner can review its history. When an account owner disconnects Makable DM or asks us to delete their data, we delete their access token at once and their comment records within 30 days. A commenter can ask for their data to be deleted at any time (see below).</p>
+
+<h2>Deleting your data</h2>
+<p>Follow the steps on our <a href="/makable-dm/data-deletion">data deletion page</a>, or email <a href="mailto:support@makable.tech">support@makable.tech</a>. Account owners can also remove Makable DM from Instagram under Settings → Website permissions → Apps and websites.</p>
+
+<h2>Security</h2>
+<p>Access tokens and API keys are stored as encrypted secrets or in access-controlled storage, all traffic uses HTTPS, and webhook requests from Meta are verified by their signature before they are processed.</p>
+
+<h2>Children</h2>
+<p>Makable DM is not directed at children under 13, and we do not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy, we will update the date above and post the new version on this page.</p>
+
+<h2>Contact</h2>
+<p>makable · <a href="https://makable.tech">makable.tech</a> · <a href="mailto:support@makable.tech">support@makable.tech</a></p>
+</body>
+</html>
