@@ -1,16 +1,14 @@
 import { ArrowRight, Code, GitBranch, KeyRound, ShieldCheck } from 'lucide-react'
 import { Link } from 'react-router'
-import { GithubIcon } from '@/shared/ui/github-icon'
 import { MakableIcon } from '@/shared/ui/makable-logo'
 import { Aurora } from '../components/landing'
 import { SiteFooter } from '../components/site-footer'
-import { REPO_URL } from '../lib/links'
 
 const PRINCIPLES = [
   {
     icon: Code,
     title: 'Open source',
-    text: 'The builder is developed in the open on GitHub. Read the code, file issues, send pull requests.',
+    text: 'The builder itself is open source, with no black box between you and your site.',
   },
   {
     icon: GitBranch,
@@ -78,7 +76,7 @@ export function AboutPage() {
       <section className="px-4 py-20">
         <div className="mx-auto flex max-w-3xl flex-col items-center gap-4 text-center">
           <h2 className="text-3xl font-semibold tracking-tight">Build it with us</h2>
-          <p className="text-muted-foreground">makable is young. Ideas, bug reports and contributions are all welcome.</p>
+          <p className="text-muted-foreground">makable is young. Ideas and bug reports are always welcome.</p>
           <div className="mt-2 flex flex-wrap justify-center gap-3">
             <Link
               to="/"
@@ -87,15 +85,6 @@ export function AboutPage() {
               Start building
               <ArrowRight className="size-4" />
             </Link>
-            <a
-              href={REPO_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border bg-background px-5 py-2.5 text-sm font-medium shadow-xs transition-colors hover:bg-accent"
-            >
-              <GithubIcon className="size-4" />
-              View on GitHub
-            </a>
           </div>
         </div>
       </section>
