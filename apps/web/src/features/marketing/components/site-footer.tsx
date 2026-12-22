@@ -1,8 +1,7 @@
 import { Link } from 'react-router'
 import { analytics } from '@/shared/lib/analytics'
-import { GithubIcon } from '@/shared/ui/github-icon'
 import { MakableLogo } from '@/shared/ui/makable-logo'
-import { ISSUES_URL, MEETING_URL, REPO_URL, SUPPORT_EMAIL, SUPPORT_MAILTO, WHATSAPP_URL } from '../lib/links'
+import { MEETING_URL, SUPPORT_EMAIL, SUPPORT_MAILTO, WHATSAPP_URL } from '../lib/links'
 import { FooterLogo } from './footer-logo'
 
 type SupportChannel = 'whatsapp' | 'email' | 'call'
@@ -15,13 +14,6 @@ const COLUMNS: { title: string; links: FooterLink[] }[] = [
       { label: 'Builder', to: '/' },
       { label: 'About', to: '/about' },
       { label: 'AI models', to: '/settings' },
-    ],
-  },
-  {
-    title: 'Open source',
-    links: [
-      { label: 'GitHub', href: REPO_URL },
-      { label: 'Report an issue', href: ISSUES_URL },
     ],
   },
   {
@@ -40,21 +32,12 @@ const YEAR = new Date().getFullYear()
 export function SiteFooter() {
   return (
     <footer className="relative overflow-hidden border-t bg-muted/40">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 pt-14 sm:px-6 sm:grid-cols-3 lg:grid-cols-[2fr_1fr_1fr_1fr]">
-        <div className="space-y-4 sm:col-span-3 lg:col-span-1">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 pt-14 sm:px-6 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr]">
+        <div className="space-y-4 sm:col-span-2 lg:col-span-1">
           <MakableLogo iconClassName="size-7" textClassName="text-lg font-bold tracking-tight" />
           <p className="max-w-xs text-sm text-muted-foreground">
             An open-source AI website builder. Chat your way to a website and publish it from your own GitHub.
           </p>
-          <a
-            href={REPO_URL}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border bg-background px-3 py-1.5 text-sm font-medium shadow-xs transition-colors hover:bg-accent"
-          >
-            <GithubIcon className="size-4" />
-            Star on GitHub
-          </a>
         </div>
         {COLUMNS.map((column) => (
           <nav key={column.title} aria-label={column.title} className="space-y-3">
